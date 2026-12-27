@@ -58,3 +58,13 @@ if (HTTP_MODE) {
     `[Config] --http mode enabled. MCP Streamable HTTP transport on port ${MCP_PORT}.`,
   );
 }
+
+// ── DeepSeek config (OpenAI-compatible) ──
+export const DEEPSEEK_API_KEY: string | null =
+  process.env.DEEPSEEK_API_KEY || null;
+export const DEEPSEEK_BASE_URL: string =
+  process.env.DEEPSEEK_BASE_URL || "https://api.deepseek.com";
+export const DEEPSEEK_MODEL: string =
+  process.env.DEEPSEEK_MODEL || "deepseek-chat";
+export const DEEPSEEK_MAX_TOKENS: number =
+  parseInt(process.env.DEEPSEEK_MAX_TOKENS || "8000", 10);
